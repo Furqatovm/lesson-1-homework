@@ -8,6 +8,8 @@ import { FaCalendarDays } from "react-icons/fa6";
 
 import { LuPencil } from "react-icons/lu";
 import { FaPlus } from "react-icons/fa6";
+import { GrRefresh } from "react-icons/gr";
+
 
 
 
@@ -71,14 +73,68 @@ const Hero = () => {
                     <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Account Name</span>
                     <span className='text-[#0E253C] text-[14px] font-medium'>TRUCK GREAR</span>
                 </div>
-                <div className='py-4 flex flex-col gap-1'>
+                <div className='py-2 flex flex-col gap-1'>
                     <div className='flex justify-between items-center'>
-                    <span className='text-[#0E253C] font-semibold text-[1rem]'>Business Details</span>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Email</span>
                     <FaPlus className='text-[#513CCE] text-[18px] font-normal' />
                     </div>
                     <span className='text-[#0E253C] text-[14px] font-medium block'>Jillali@Onechanneladmin.Com</span>
                     <span className='text-[#0E253C] text-[14px] font-medium block'>Jillali@Onechanneladmin.Com</span>
                 </div>
+
+                <div className='py-2 flex flex-col gap-1'>
+                    <div className='flex justify-between items-center'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Phone number</span>
+                    <FaPlus className='text-[#513CCE] text-[18px] font-normal' />
+                    </div>
+                    <span className='text-[#0E253C] text-[14px] font-medium block'>+1 344 434 4455</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium block'>+1 344 434 4455</span>
+                </div>
+
+                <div className='flex flex-col py-2'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Contact Owner</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium'>Suchithkumar@Onechanneladmin.Com</span>
+                </div>
+
+                <div className='flex flex-col py-2'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Company Type</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium'>Partner</span>
+                </div>
+
+
+                <div className='flex flex-col py-2'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Industry</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium'>Accounting</span>
+                </div>
+                <div className='flex flex-col py-2'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>Website:</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium'>WWW.TRUCKGEAR.COM</span>
+                </div>
+
+                <div className='flex flex-col py-2'>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase'>No of Employees</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium'>10</span>
+                </div>
+
+                <div className='flex justify-between items-center py-2'>
+                    <div>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase block'>Credit Limit</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium block'>$ 5000</span>
+                    </div>
+                    <FaPlus className='text-[#513CCE] text-[18px] font-normal' />
+
+                </div>
+
+                <div className='flex justify-between items-center py-2'>
+                    <div>
+                    <span className='text-[11px] text-[#0E253CD9] font-medium uppercase block'>Available Credit</span>
+                    <span className='text-[#0E253C] text-[14px] font-medium block'>$ 806.71</span>
+                    </div>
+                    <GrRefresh className='text-[#513CCE] text-[18px] font-normal' />
+
+                </div>
+
+
 
                 </div>
             </Card>
