@@ -1,5 +1,5 @@
+import React, { useState } from 'react';
 import { Card } from 'antd'
-import React from 'react'
 
 import { MdEmail } from "react-icons/md";
 import { PiPhoneCallFill } from "react-icons/pi";
@@ -9,14 +9,21 @@ import { FaCalendarDays } from "react-icons/fa6";
 import { LuPencil } from "react-icons/lu";
 import { FaPlus } from "react-icons/fa6";
 import { GrRefresh } from "react-icons/gr";
+import { Radio, Select } from 'antd';
 
+import Swiper from './swiper';
+import Barchart from './barchart';
 
 
 
 
 const Hero = () => {
+    const [placement, SetPlacement] = useState('topLeft');
+  const placementChange = e => {
+    SetPlacement(e.target.value);
+  };
   return (
-    <div className='max-w-337.5 mx-auto'>
+    <div className='max-w-337.5 mx-auto flex justify-between '>
         <section className='sidebar w-[30%] flex flex-col gap-4 py-6'>
             <Card>
 
@@ -139,8 +146,29 @@ const Hero = () => {
                 </div>
             </Card>
         </section>
-        <section>
-        
+        <section className='w-[68%] py-6 bg-white'>
+        <div>
+      <Radio.Group onChange={placementChange} className='flex! gap-2! items-center' value={placement}>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]"}`}  value="topLeft">Dashboard</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="topRight">Orders</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="bottomLeft">Address</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="bottomRight">Notes</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="kimdir">Tasks</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="nimadir">Contacts</Radio.Button>
+        <Radio.Button className={`bg-[#F6F8F9] rounded-[5px] text-[14px] text-[#0E253CD9] rounded-b-none ${focus ? "bg-white text-[#513CCE] font-medium": "bg-[#F6F8F9] font-normal text-[#0E253CD9]!"}`}  value="kim">Credit History</Radio.Button>
+      </Radio.Group >
+      <br />
+      <br />
+    </div>
+
+    <section className="swiper w-full">
+    <Swiper />
+
+   <div className='flex gap-2 bg-white p-2'>
+   <Barchart />
+   <Barchart /> 
+   </div>
+    </section>
         </section>
     </div>
   )
